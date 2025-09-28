@@ -1,0 +1,14 @@
+{
+  "name": "image-upload-dapp",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "hardhat",
+    "frontend"
+  ],
+  "scripts": {
+    "postinstall": "cd ./frontend && npm run genabi || exit 0"
+  }
+}
+
+

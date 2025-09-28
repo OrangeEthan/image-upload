@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+hardhat/node_modules/
+
+# Next.js
+.next/
+frontend/.next/
+out/
+frontend/out/
+
+# Build outputs
+dist/
+coverage/
+
+# Hardhat caches and artifacts
+hardhat/cache/
+hardhat/artifacts/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*.local
+.env.local
+
+
